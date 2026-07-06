@@ -70,8 +70,8 @@ body{
     margin-bottom:10px;
 }
 .hero h1 {
-    font-size: 28px;
-    letter-spacing: 3px;
+    font-size: 23px;
+    letter-spacing: 7px;
     font-weight: bold;
     margin-bottom: 5px;
     white-space: nowrap;
@@ -81,9 +81,10 @@ body{
 }
 .tagline{
     font-size:26px;
+     letter-spacing: 1px;
     color:#7d7d7d;
     margin-left: 10px;
-    margin-bottom:65px;
+    margin-bottom:80px;
 }
 .buttons {
     display: flex;
@@ -146,6 +147,7 @@ body{
     width:55%;
     text-align:center;
     margin-bottom: -180px;
+    transform:scale(1.30);
 }
 .section-img img{
     width:100%;
@@ -156,13 +158,14 @@ body{
     transform: scale(0.8);
 }
 .section-text h2{
-    font-size:28px;
-    letter-spacing:4px;
+    font-size:30px;
+    letter-spacing:7px;
     margin-bottom:20px;
     margin-left: 60px;
 }
 .section-text p{
-    font-size:24px;
+    font-size:28px;
+    letter-spacing:2px;
     color:#777;
     line-height:1.5;
     margin-left: -60px;
