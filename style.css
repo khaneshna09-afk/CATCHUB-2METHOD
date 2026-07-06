@@ -21,6 +21,7 @@ body{
     background:linear-gradient(to bottom,#ececec,#ffffff);
     position:relative;
     overflow:hidden;
+    margin-bottom: -60px;
 }
 /* Curved White Bottom */
 .hero::after{
@@ -33,36 +34,64 @@ body{
     left:-40%;
     border-radius:50%;
 }
-.hero-left{
-    width:45%;
-    position:relative;
-    z-index:2;
+/* Targets the Catchhub logo image specifically */
+.hero-left img:first-of-type {
+    transform: scale(1.15);       /* Makes it 15% bigger */
+    transform-origin: left center; /* Keeps it aligned properly on the left while growing */
+    margin-left: 50px;
 }
-.hero-right{
-    width:55%;
-    display:flex;
-    justify-content:flex-end;
-    position:relative;
-    z-index:2;
+.hero-left {
+    width: 45%;
+    position: relative;
+    z-index: 2;
+    
+    /* Pushes the text and buttons away from the left edge toward the center */
+    padding-left: 5%; 
+    
+    /* Optional: Ensures everything inside stacks nicely as you move it */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-right {
+    width: 55%;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    z-index: 2;
+    
+    /* Keeps the position right, and shrinks the size to 90% */
+    transform: translateX(70px) scale(0.9); 
+    margin-bottom: -20px;
 }
 .logo{
     width:320px;
     margin-bottom:10px;
 }
-.hero h1{
-    font-size:25px;
-    letter-spacing:4px;
-    font-weight:bold;
-    margin-bottom:15px;
+.hero h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    
+    /* Changed from 20px to negative to pull the text away from the phones */
+    margin-left: -40px; 
 }
 .tagline{
     font-size:26px;
     color:#7d7d7d;
-    margin-bottom:40px;
+    margin-left: 10px;
+    margin-bottom:65px;
 }
-.buttons{
-    display:flex;
-    gap:15px;
+.buttons {
+    display: flex;
+    gap: 50px;
+    margin-right: 45px; /* Keeps your margin-right intact */
+    
+    /* Forces the buttons to slide to the right, ignoring any layout walls */
+    transform: translateX(-60px); 
 }
 .store-btn{
     width:190px;
@@ -74,6 +103,7 @@ body{
 .phones{
     width:700px;
     filter:drop-shadow(0 25px 25px rgba(0,0,0,.18));
+    
 }
 /* ================= OTHER SECTIONS ================= */
 .container{
@@ -83,35 +113,62 @@ body{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    gap:60px;
+    gap:95px;
+     transform: translateX(-60px); 
 }
 .row-reverse{
     flex-direction:row-reverse;
 }
-.section-text{
-    width:45%;
+.section-text {
+    width: 45%;
+    margin: 0 auto; /* Centers the whole container box */
+}
+
+/* Centers the CHANNELS heading */
+.section-text h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px;
+    letter-spacing: 8px; /* Adds that clean spacing between letters seen in the image */
+    margin-top: 10px;
+    margin-bottom: 15px;
+    margin-left: 60px;
+}
+
+/* Centers both lines of the paragraph */
+.section-text p {
+    text-align: center;
+    line-height: 1.6; /* Gives breathing room between the two lines */
+    color: #666; /* Adjust this to match your exact text color */
+    margin-right: -80px;
 }
 .section-img{
     width:55%;
     text-align:center;
+    margin-bottom: -180px;
 }
 .section-img img{
     width:100%;
     max-width:520px;
     filter:drop-shadow(0 15px 25px rgba(0,0,0,.15));
+    margin-right: -60px;
+    margin-top: -80px;
+    transform: scale(0.8);
 }
 .section-text h2{
-    font-size:40px;
+    font-size:28px;
     letter-spacing:4px;
     margin-bottom:20px;
+    margin-left: 60px;
 }
 .section-text p{
     font-size:24px;
     color:#777;
     line-height:1.5;
+    margin-left: -60px;
 }
 .vectors{
-    width:380px;
+    width:440px;
     margin-bottom:30px;
 }
 /* ================= FOOTER ================= */
